@@ -1,0 +1,6 @@
+Welcome to the demo-custom-logout wiki!
+
+
+{
+  "dos": 3
+}
